@@ -1,0 +1,1908 @@
+{
+  "penerima": {
+    "2022": {
+      "1": {
+        "-DM20220001": {
+          "nik": "7371010110000022",
+          "nama": "Dummy 2022-001",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-01-15"
+        },
+        "-DM20220013": {
+          "nik": "7371010110001222",
+          "nama": "Dummy 2022-013",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-01-15"
+        },
+        "-DM20220025": {
+          "nik": "7371010110002422",
+          "nama": "Dummy 2022-025",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-01-15"
+        },
+        "-DM20220037": {
+          "nik": "7371010110003622",
+          "nama": "Dummy 2022-037",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-01-15"
+        },
+        "-DM20220049": {
+          "nik": "7371010110004822",
+          "nama": "Dummy 2022-049",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-01-15"
+        }
+      },
+      "2": {
+        "-DM20220002": {
+          "nik": "7371010110000122",
+          "nama": "Dummy 2022-002",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-02-15"
+        },
+        "-DM20220014": {
+          "nik": "7371010110001322",
+          "nama": "Dummy 2022-014",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-02-15"
+        },
+        "-DM20220026": {
+          "nik": "7371010110002522",
+          "nama": "Dummy 2022-026",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-02-15"
+        },
+        "-DM20220038": {
+          "nik": "7371010110003722",
+          "nama": "Dummy 2022-038",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-02-15"
+        },
+        "-DM20220050": {
+          "nik": "7371010110004922",
+          "nama": "Dummy 2022-050",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-02-15"
+        }
+      },
+      "3": {
+        "-DM20220003": {
+          "nik": "7371010110000222",
+          "nama": "Dummy 2022-003",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-03-15"
+        },
+        "-DM20220015": {
+          "nik": "7371010110001422",
+          "nama": "Dummy 2022-015",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-03-15"
+        },
+        "-DM20220027": {
+          "nik": "7371010110002622",
+          "nama": "Dummy 2022-027",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-03-15"
+        },
+        "-DM20220039": {
+          "nik": "7371010110003822",
+          "nama": "Dummy 2022-039",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-03-15"
+        }
+      },
+      "4": {
+        "-DM20220004": {
+          "nik": "7371010110000322",
+          "nama": "Dummy 2022-004",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-04-15"
+        },
+        "-DM20220016": {
+          "nik": "7371010110001522",
+          "nama": "Dummy 2022-016",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-04-15"
+        },
+        "-DM20220028": {
+          "nik": "7371010110002722",
+          "nama": "Dummy 2022-028",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-04-15"
+        },
+        "-DM20220040": {
+          "nik": "7371010110003922",
+          "nama": "Dummy 2022-040",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-04-15"
+        }
+      },
+      "5": {
+        "-DM20220005": {
+          "nik": "7371010110000422",
+          "nama": "Dummy 2022-005",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-05-15"
+        },
+        "-DM20220017": {
+          "nik": "7371010110001622",
+          "nama": "Dummy 2022-017",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-05-15"
+        },
+        "-DM20220029": {
+          "nik": "7371010110002822",
+          "nama": "Dummy 2022-029",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-05-15"
+        },
+        "-DM20220041": {
+          "nik": "7371010110004022",
+          "nama": "Dummy 2022-041",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-05-15"
+        }
+      },
+      "6": {
+        "-DM20220006": {
+          "nik": "7371010110000522",
+          "nama": "Dummy 2022-006",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-06-15"
+        },
+        "-DM20220018": {
+          "nik": "7371010110001722",
+          "nama": "Dummy 2022-018",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-06-15"
+        },
+        "-DM20220030": {
+          "nik": "7371010110002922",
+          "nama": "Dummy 2022-030",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-06-15"
+        },
+        "-DM20220042": {
+          "nik": "7371010110004122",
+          "nama": "Dummy 2022-042",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-06-15"
+        }
+      },
+      "7": {
+        "-DM20220007": {
+          "nik": "7371010110000622",
+          "nama": "Dummy 2022-007",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-07-15"
+        },
+        "-DM20220019": {
+          "nik": "7371010110001822",
+          "nama": "Dummy 2022-019",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-07-15"
+        },
+        "-DM20220031": {
+          "nik": "7371010110003022",
+          "nama": "Dummy 2022-031",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-07-15"
+        },
+        "-DM20220043": {
+          "nik": "7371010110004222",
+          "nama": "Dummy 2022-043",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-07-15"
+        }
+      },
+      "8": {
+        "-DM20220008": {
+          "nik": "7371010110000722",
+          "nama": "Dummy 2022-008",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-08-15"
+        },
+        "-DM20220020": {
+          "nik": "7371010110001922",
+          "nama": "Dummy 2022-020",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-08-15"
+        },
+        "-DM20220032": {
+          "nik": "7371010110003122",
+          "nama": "Dummy 2022-032",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-08-15"
+        },
+        "-DM20220044": {
+          "nik": "7371010110004322",
+          "nama": "Dummy 2022-044",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-08-15"
+        }
+      },
+      "9": {
+        "-DM20220009": {
+          "nik": "7371010110000822",
+          "nama": "Dummy 2022-009",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-09-15"
+        },
+        "-DM20220021": {
+          "nik": "7371010110002022",
+          "nama": "Dummy 2022-021",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-09-15"
+        },
+        "-DM20220033": {
+          "nik": "7371010110003222",
+          "nama": "Dummy 2022-033",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-09-15"
+        },
+        "-DM20220045": {
+          "nik": "7371010110004422",
+          "nama": "Dummy 2022-045",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-09-15"
+        }
+      },
+      "10": {
+        "-DM20220010": {
+          "nik": "7371010110000922",
+          "nama": "Dummy 2022-010",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-10-15"
+        },
+        "-DM20220022": {
+          "nik": "7371010110002122",
+          "nama": "Dummy 2022-022",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-10-15"
+        },
+        "-DM20220034": {
+          "nik": "7371010110003322",
+          "nama": "Dummy 2022-034",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-10-15"
+        },
+        "-DM20220046": {
+          "nik": "7371010110004522",
+          "nama": "Dummy 2022-046",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-10-15"
+        }
+      },
+      "11": {
+        "-DM20220011": {
+          "nik": "7371010110001022",
+          "nama": "Dummy 2022-011",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-11-15"
+        },
+        "-DM20220023": {
+          "nik": "7371010110002222",
+          "nama": "Dummy 2022-023",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-11-15"
+        },
+        "-DM20220035": {
+          "nik": "7371010110003422",
+          "nama": "Dummy 2022-035",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2022-11-15"
+        },
+        "-DM20220047": {
+          "nik": "7371010110004622",
+          "nama": "Dummy 2022-047",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-11-15"
+        }
+      },
+      "12": {
+        "-DM20220012": {
+          "nik": "7371010110001122",
+          "nama": "Dummy 2022-012",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2022-12-15"
+        },
+        "-DM20220024": {
+          "nik": "7371010110002322",
+          "nama": "Dummy 2022-024",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2022-12-15"
+        },
+        "-DM20220036": {
+          "nik": "7371010110003522",
+          "nama": "Dummy 2022-036",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2022-12-15"
+        },
+        "-DM20220048": {
+          "nik": "7371010110004722",
+          "nama": "Dummy 2022-048",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2022-12-15"
+        }
+      }
+    },
+    "2023": {
+      "1": {
+        "-DM20230001": {
+          "nik": "7371010110000023",
+          "nama": "Dummy 2023-001",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-01-15"
+        },
+        "-DM20230013": {
+          "nik": "7371010110001223",
+          "nama": "Dummy 2023-013",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-01-15"
+        },
+        "-DM20230025": {
+          "nik": "7371010110002423",
+          "nama": "Dummy 2023-025",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-01-15"
+        },
+        "-DM20230037": {
+          "nik": "7371010110003623",
+          "nama": "Dummy 2023-037",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-01-15"
+        },
+        "-DM20230049": {
+          "nik": "7371010110004823",
+          "nama": "Dummy 2023-049",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-01-15"
+        }
+      },
+      "2": {
+        "-DM20230002": {
+          "nik": "7371010110000123",
+          "nama": "Dummy 2023-002",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-02-15"
+        },
+        "-DM20230014": {
+          "nik": "7371010110001323",
+          "nama": "Dummy 2023-014",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-02-15"
+        },
+        "-DM20230026": {
+          "nik": "7371010110002523",
+          "nama": "Dummy 2023-026",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-02-15"
+        },
+        "-DM20230038": {
+          "nik": "7371010110003723",
+          "nama": "Dummy 2023-038",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-02-15"
+        },
+        "-DM20230050": {
+          "nik": "7371010110004923",
+          "nama": "Dummy 2023-050",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-02-15"
+        }
+      },
+      "3": {
+        "-DM20230003": {
+          "nik": "7371010110000223",
+          "nama": "Dummy 2023-003",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-03-15"
+        },
+        "-DM20230015": {
+          "nik": "7371010110001423",
+          "nama": "Dummy 2023-015",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-03-15"
+        },
+        "-DM20230027": {
+          "nik": "7371010110002623",
+          "nama": "Dummy 2023-027",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-03-15"
+        },
+        "-DM20230039": {
+          "nik": "7371010110003823",
+          "nama": "Dummy 2023-039",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-03-15"
+        }
+      },
+      "4": {
+        "-DM20230004": {
+          "nik": "7371010110000323",
+          "nama": "Dummy 2023-004",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-04-15"
+        },
+        "-DM20230016": {
+          "nik": "7371010110001523",
+          "nama": "Dummy 2023-016",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-04-15"
+        },
+        "-DM20230028": {
+          "nik": "7371010110002723",
+          "nama": "Dummy 2023-028",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-04-15"
+        },
+        "-DM20230040": {
+          "nik": "7371010110003923",
+          "nama": "Dummy 2023-040",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-04-15"
+        }
+      },
+      "5": {
+        "-DM20230005": {
+          "nik": "7371010110000423",
+          "nama": "Dummy 2023-005",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-05-15"
+        },
+        "-DM20230017": {
+          "nik": "7371010110001623",
+          "nama": "Dummy 2023-017",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-05-15"
+        },
+        "-DM20230029": {
+          "nik": "7371010110002823",
+          "nama": "Dummy 2023-029",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-05-15"
+        },
+        "-DM20230041": {
+          "nik": "7371010110004023",
+          "nama": "Dummy 2023-041",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-05-15"
+        }
+      },
+      "6": {
+        "-DM20230006": {
+          "nik": "7371010110000523",
+          "nama": "Dummy 2023-006",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-06-15"
+        },
+        "-DM20230018": {
+          "nik": "7371010110001723",
+          "nama": "Dummy 2023-018",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-06-15"
+        },
+        "-DM20230030": {
+          "nik": "7371010110002923",
+          "nama": "Dummy 2023-030",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-06-15"
+        },
+        "-DM20230042": {
+          "nik": "7371010110004123",
+          "nama": "Dummy 2023-042",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-06-15"
+        }
+      },
+      "7": {
+        "-DM20230007": {
+          "nik": "7371010110000623",
+          "nama": "Dummy 2023-007",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-07-15"
+        },
+        "-DM20230019": {
+          "nik": "7371010110001823",
+          "nama": "Dummy 2023-019",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-07-15"
+        },
+        "-DM20230031": {
+          "nik": "7371010110003023",
+          "nama": "Dummy 2023-031",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-07-15"
+        },
+        "-DM20230043": {
+          "nik": "7371010110004223",
+          "nama": "Dummy 2023-043",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-07-15"
+        }
+      },
+      "8": {
+        "-DM20230008": {
+          "nik": "7371010110000723",
+          "nama": "Dummy 2023-008",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-08-15"
+        },
+        "-DM20230020": {
+          "nik": "7371010110001923",
+          "nama": "Dummy 2023-020",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-08-15"
+        },
+        "-DM20230032": {
+          "nik": "7371010110003123",
+          "nama": "Dummy 2023-032",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-08-15"
+        },
+        "-DM20230044": {
+          "nik": "7371010110004323",
+          "nama": "Dummy 2023-044",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-08-15"
+        }
+      },
+      "9": {
+        "-DM20230009": {
+          "nik": "7371010110000823",
+          "nama": "Dummy 2023-009",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-09-15"
+        },
+        "-DM20230021": {
+          "nik": "7371010110002023",
+          "nama": "Dummy 2023-021",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-09-15"
+        },
+        "-DM20230033": {
+          "nik": "7371010110003223",
+          "nama": "Dummy 2023-033",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-09-15"
+        },
+        "-DM20230045": {
+          "nik": "7371010110004423",
+          "nama": "Dummy 2023-045",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-09-15"
+        }
+      },
+      "10": {
+        "-DM20230010": {
+          "nik": "7371010110000923",
+          "nama": "Dummy 2023-010",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-10-15"
+        },
+        "-DM20230022": {
+          "nik": "7371010110002123",
+          "nama": "Dummy 2023-022",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-10-15"
+        },
+        "-DM20230034": {
+          "nik": "7371010110003323",
+          "nama": "Dummy 2023-034",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-10-15"
+        },
+        "-DM20230046": {
+          "nik": "7371010110004523",
+          "nama": "Dummy 2023-046",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-10-15"
+        }
+      },
+      "11": {
+        "-DM20230011": {
+          "nik": "7371010110001023",
+          "nama": "Dummy 2023-011",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-11-15"
+        },
+        "-DM20230023": {
+          "nik": "7371010110002223",
+          "nama": "Dummy 2023-023",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-11-15"
+        },
+        "-DM20230035": {
+          "nik": "7371010110003423",
+          "nama": "Dummy 2023-035",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2023-11-15"
+        },
+        "-DM20230047": {
+          "nik": "7371010110004623",
+          "nama": "Dummy 2023-047",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-11-15"
+        }
+      },
+      "12": {
+        "-DM20230012": {
+          "nik": "7371010110001123",
+          "nama": "Dummy 2023-012",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2023-12-15"
+        },
+        "-DM20230024": {
+          "nik": "7371010110002323",
+          "nama": "Dummy 2023-024",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2023-12-15"
+        },
+        "-DM20230036": {
+          "nik": "7371010110003523",
+          "nama": "Dummy 2023-036",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2023-12-15"
+        },
+        "-DM20230048": {
+          "nik": "7371010110004723",
+          "nama": "Dummy 2023-048",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2023-12-15"
+        }
+      }
+    },
+    "2024": {
+      "1": {
+        "-DM20240001": {
+          "nik": "7371010110000024",
+          "nama": "Dummy 2024-001",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-01-15"
+        },
+        "-DM20240013": {
+          "nik": "7371010110001224",
+          "nama": "Dummy 2024-013",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-01-15"
+        },
+        "-DM20240025": {
+          "nik": "7371010110002424",
+          "nama": "Dummy 2024-025",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-01-15"
+        },
+        "-DM20240037": {
+          "nik": "7371010110003624",
+          "nama": "Dummy 2024-037",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-01-15"
+        },
+        "-DM20240049": {
+          "nik": "7371010110004824",
+          "nama": "Dummy 2024-049",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-01-15"
+        }
+      },
+      "2": {
+        "-DM20240002": {
+          "nik": "7371010110000124",
+          "nama": "Dummy 2024-002",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-02-15"
+        },
+        "-DM20240014": {
+          "nik": "7371010110001324",
+          "nama": "Dummy 2024-014",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-02-15"
+        },
+        "-DM20240026": {
+          "nik": "7371010110002524",
+          "nama": "Dummy 2024-026",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-02-15"
+        },
+        "-DM20240038": {
+          "nik": "7371010110003724",
+          "nama": "Dummy 2024-038",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-02-15"
+        },
+        "-DM20240050": {
+          "nik": "7371010110004924",
+          "nama": "Dummy 2024-050",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-02-15"
+        }
+      },
+      "3": {
+        "-DM20240003": {
+          "nik": "7371010110000224",
+          "nama": "Dummy 2024-003",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-03-15"
+        },
+        "-DM20240015": {
+          "nik": "7371010110001424",
+          "nama": "Dummy 2024-015",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-03-15"
+        },
+        "-DM20240027": {
+          "nik": "7371010110002624",
+          "nama": "Dummy 2024-027",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-03-15"
+        },
+        "-DM20240039": {
+          "nik": "7371010110003824",
+          "nama": "Dummy 2024-039",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-03-15"
+        }
+      },
+      "4": {
+        "-DM20240004": {
+          "nik": "7371010110000324",
+          "nama": "Dummy 2024-004",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-04-15"
+        },
+        "-DM20240016": {
+          "nik": "7371010110001524",
+          "nama": "Dummy 2024-016",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-04-15"
+        },
+        "-DM20240028": {
+          "nik": "7371010110002724",
+          "nama": "Dummy 2024-028",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-04-15"
+        },
+        "-DM20240040": {
+          "nik": "7371010110003924",
+          "nama": "Dummy 2024-040",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-04-15"
+        }
+      },
+      "5": {
+        "-DM20240005": {
+          "nik": "7371010110000424",
+          "nama": "Dummy 2024-005",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-05-15"
+        },
+        "-DM20240017": {
+          "nik": "7371010110001624",
+          "nama": "Dummy 2024-017",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-05-15"
+        },
+        "-DM20240029": {
+          "nik": "7371010110002824",
+          "nama": "Dummy 2024-029",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-05-15"
+        },
+        "-DM20240041": {
+          "nik": "7371010110004024",
+          "nama": "Dummy 2024-041",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-05-15"
+        }
+      },
+      "6": {
+        "-DM20240006": {
+          "nik": "7371010110000524",
+          "nama": "Dummy 2024-006",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-06-15"
+        },
+        "-DM20240018": {
+          "nik": "7371010110001724",
+          "nama": "Dummy 2024-018",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-06-15"
+        },
+        "-DM20240030": {
+          "nik": "7371010110002924",
+          "nama": "Dummy 2024-030",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-06-15"
+        },
+        "-DM20240042": {
+          "nik": "7371010110004124",
+          "nama": "Dummy 2024-042",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-06-15"
+        }
+      },
+      "7": {
+        "-DM20240007": {
+          "nik": "7371010110000624",
+          "nama": "Dummy 2024-007",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-07-15"
+        },
+        "-DM20240019": {
+          "nik": "7371010110001824",
+          "nama": "Dummy 2024-019",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-07-15"
+        },
+        "-DM20240031": {
+          "nik": "7371010110003024",
+          "nama": "Dummy 2024-031",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-07-15"
+        },
+        "-DM20240043": {
+          "nik": "7371010110004224",
+          "nama": "Dummy 2024-043",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-07-15"
+        }
+      },
+      "8": {
+        "-DM20240008": {
+          "nik": "7371010110000724",
+          "nama": "Dummy 2024-008",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-08-15"
+        },
+        "-DM20240020": {
+          "nik": "7371010110001924",
+          "nama": "Dummy 2024-020",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-08-15"
+        },
+        "-DM20240032": {
+          "nik": "7371010110003124",
+          "nama": "Dummy 2024-032",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-08-15"
+        },
+        "-DM20240044": {
+          "nik": "7371010110004324",
+          "nama": "Dummy 2024-044",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-08-15"
+        }
+      },
+      "9": {
+        "-DM20240009": {
+          "nik": "7371010110000824",
+          "nama": "Dummy 2024-009",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-09-15"
+        },
+        "-DM20240021": {
+          "nik": "7371010110002024",
+          "nama": "Dummy 2024-021",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-09-15"
+        },
+        "-DM20240033": {
+          "nik": "7371010110003224",
+          "nama": "Dummy 2024-033",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-09-15"
+        },
+        "-DM20240045": {
+          "nik": "7371010110004424",
+          "nama": "Dummy 2024-045",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-09-15"
+        }
+      },
+      "10": {
+        "-DM20240010": {
+          "nik": "7371010110000924",
+          "nama": "Dummy 2024-010",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-10-15"
+        },
+        "-DM20240022": {
+          "nik": "7371010110002124",
+          "nama": "Dummy 2024-022",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-10-15"
+        },
+        "-DM20240034": {
+          "nik": "7371010110003324",
+          "nama": "Dummy 2024-034",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-10-15"
+        },
+        "-DM20240046": {
+          "nik": "7371010110004524",
+          "nama": "Dummy 2024-046",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-10-15"
+        }
+      },
+      "11": {
+        "-DM20240011": {
+          "nik": "7371010110001024",
+          "nama": "Dummy 2024-011",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-11-15"
+        },
+        "-DM20240023": {
+          "nik": "7371010110002224",
+          "nama": "Dummy 2024-023",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-11-15"
+        },
+        "-DM20240035": {
+          "nik": "7371010110003424",
+          "nama": "Dummy 2024-035",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2024-11-15"
+        },
+        "-DM20240047": {
+          "nik": "7371010110004624",
+          "nama": "Dummy 2024-047",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-11-15"
+        }
+      },
+      "12": {
+        "-DM20240012": {
+          "nik": "7371010110001124",
+          "nama": "Dummy 2024-012",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2024-12-15"
+        },
+        "-DM20240024": {
+          "nik": "7371010110002324",
+          "nama": "Dummy 2024-024",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2024-12-15"
+        },
+        "-DM20240036": {
+          "nik": "7371010110003524",
+          "nama": "Dummy 2024-036",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2024-12-15"
+        },
+        "-DM20240048": {
+          "nik": "7371010110004724",
+          "nama": "Dummy 2024-048",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2024-12-15"
+        }
+      }
+    },
+    "2025": {
+      "1": {
+        "-DM20250001": {
+          "nik": "7371010110000025",
+          "nama": "Dummy 2025-001",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-01-15"
+        },
+        "-DM20250013": {
+          "nik": "7371010110001225",
+          "nama": "Dummy 2025-013",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-01-15"
+        },
+        "-DM20250025": {
+          "nik": "7371010110002425",
+          "nama": "Dummy 2025-025",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-01-15"
+        },
+        "-DM20250037": {
+          "nik": "7371010110003625",
+          "nama": "Dummy 2025-037",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-01-15"
+        },
+        "-DM20250049": {
+          "nik": "7371010110004825",
+          "nama": "Dummy 2025-049",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-01-15"
+        }
+      },
+      "2": {
+        "-DM20250002": {
+          "nik": "7371010110000125",
+          "nama": "Dummy 2025-002",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-02-15"
+        },
+        "-DM20250014": {
+          "nik": "7371010110001325",
+          "nama": "Dummy 2025-014",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-02-15"
+        },
+        "-DM20250026": {
+          "nik": "7371010110002525",
+          "nama": "Dummy 2025-026",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-02-15"
+        },
+        "-DM20250038": {
+          "nik": "7371010110003725",
+          "nama": "Dummy 2025-038",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-02-15"
+        },
+        "-DM20250050": {
+          "nik": "7371010110004925",
+          "nama": "Dummy 2025-050",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-02-15"
+        }
+      },
+      "3": {
+        "-DM20250003": {
+          "nik": "7371010110000225",
+          "nama": "Dummy 2025-003",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-03-15"
+        },
+        "-DM20250015": {
+          "nik": "7371010110001425",
+          "nama": "Dummy 2025-015",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-03-15"
+        },
+        "-DM20250027": {
+          "nik": "7371010110002625",
+          "nama": "Dummy 2025-027",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-03-15"
+        },
+        "-DM20250039": {
+          "nik": "7371010110003825",
+          "nama": "Dummy 2025-039",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-03-15"
+        }
+      },
+      "4": {
+        "-DM20250004": {
+          "nik": "7371010110000325",
+          "nama": "Dummy 2025-004",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-04-15"
+        },
+        "-DM20250016": {
+          "nik": "7371010110001525",
+          "nama": "Dummy 2025-016",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-04-15"
+        },
+        "-DM20250028": {
+          "nik": "7371010110002725",
+          "nama": "Dummy 2025-028",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-04-15"
+        },
+        "-DM20250040": {
+          "nik": "7371010110003925",
+          "nama": "Dummy 2025-040",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-04-15"
+        }
+      },
+      "5": {
+        "-DM20250005": {
+          "nik": "7371010110000425",
+          "nama": "Dummy 2025-005",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-05-15"
+        },
+        "-DM20250017": {
+          "nik": "7371010110001625",
+          "nama": "Dummy 2025-017",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-05-15"
+        },
+        "-DM20250029": {
+          "nik": "7371010110002825",
+          "nama": "Dummy 2025-029",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-05-15"
+        },
+        "-DM20250041": {
+          "nik": "7371010110004025",
+          "nama": "Dummy 2025-041",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-05-15"
+        }
+      },
+      "6": {
+        "-DM20250006": {
+          "nik": "7371010110000525",
+          "nama": "Dummy 2025-006",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-06-15"
+        },
+        "-DM20250018": {
+          "nik": "7371010110001725",
+          "nama": "Dummy 2025-018",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-06-15"
+        },
+        "-DM20250030": {
+          "nik": "7371010110002925",
+          "nama": "Dummy 2025-030",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-06-15"
+        },
+        "-DM20250042": {
+          "nik": "7371010110004125",
+          "nama": "Dummy 2025-042",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-06-15"
+        }
+      },
+      "7": {
+        "-DM20250007": {
+          "nik": "7371010110000625",
+          "nama": "Dummy 2025-007",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-07-15"
+        },
+        "-DM20250019": {
+          "nik": "7371010110001825",
+          "nama": "Dummy 2025-019",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-07-15"
+        },
+        "-DM20250031": {
+          "nik": "7371010110003025",
+          "nama": "Dummy 2025-031",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-07-15"
+        },
+        "-DM20250043": {
+          "nik": "7371010110004225",
+          "nama": "Dummy 2025-043",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-07-15"
+        }
+      },
+      "8": {
+        "-DM20250008": {
+          "nik": "7371010110000725",
+          "nama": "Dummy 2025-008",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-08-15"
+        },
+        "-DM20250020": {
+          "nik": "7371010110001925",
+          "nama": "Dummy 2025-020",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-08-15"
+        },
+        "-DM20250032": {
+          "nik": "7371010110003125",
+          "nama": "Dummy 2025-032",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-08-15"
+        },
+        "-DM20250044": {
+          "nik": "7371010110004325",
+          "nama": "Dummy 2025-044",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-08-15"
+        }
+      },
+      "9": {
+        "-DM20250009": {
+          "nik": "7371010110000825",
+          "nama": "Dummy 2025-009",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-09-15"
+        },
+        "-DM20250021": {
+          "nik": "7371010110002025",
+          "nama": "Dummy 2025-021",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-09-15"
+        },
+        "-DM20250033": {
+          "nik": "7371010110003225",
+          "nama": "Dummy 2025-033",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-09-15"
+        },
+        "-DM20250045": {
+          "nik": "7371010110004425",
+          "nama": "Dummy 2025-045",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Bacukiki",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-09-15"
+        }
+      },
+      "10": {
+        "-DM20250010": {
+          "nik": "7371010110000925",
+          "nama": "Dummy 2025-010",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-10-15"
+        },
+        "-DM20250022": {
+          "nik": "7371010110002125",
+          "nama": "Dummy 2025-022",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-10-15"
+        },
+        "-DM20250034": {
+          "nik": "7371010110003325",
+          "nama": "Dummy 2025-034",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-10-15"
+        },
+        "-DM20250046": {
+          "nik": "7371010110004525",
+          "nama": "Dummy 2025-046",
+          "jenis_bantuan": "PKH",
+          "kecamatan": "Bacukiki Barat",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-10-15"
+        }
+      },
+      "11": {
+        "-DM20250011": {
+          "nik": "7371010110001025",
+          "nama": "Dummy 2025-011",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-11-15"
+        },
+        "-DM20250023": {
+          "nik": "7371010110002225",
+          "nama": "Dummy 2025-023",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-11-15"
+        },
+        "-DM20250035": {
+          "nik": "7371010110003425",
+          "nama": "Dummy 2025-035",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Kampung Baru",
+          "status": "aktif",
+          "tanggal": "2025-11-15"
+        },
+        "-DM20250047": {
+          "nik": "7371010110004625",
+          "nama": "Dummy 2025-047",
+          "jenis_bantuan": "BPNT",
+          "kecamatan": "Soreang",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-11-15"
+        }
+      },
+      "12": {
+        "-DM20250012": {
+          "nik": "7371010110001125",
+          "nama": "Dummy 2025-012",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Bukit Harapan",
+          "status": "aktif",
+          "tanggal": "2025-12-15"
+        },
+        "-DM20250024": {
+          "nik": "7371010110002325",
+          "nama": "Dummy 2025-024",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lapadde",
+          "status": "aktif",
+          "tanggal": "2025-12-15"
+        },
+        "-DM20250036": {
+          "nik": "7371010110003525",
+          "nama": "Dummy 2025-036",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Lompoe",
+          "status": "aktif",
+          "tanggal": "2025-12-15"
+        },
+        "-DM20250048": {
+          "nik": "7371010110004725",
+          "nama": "Dummy 2025-048",
+          "jenis_bantuan": "BLT",
+          "kecamatan": "Ujung",
+          "kelurahan": "Watang Soreang",
+          "status": "aktif",
+          "tanggal": "2025-12-15"
+        }
+      }
+    }
+  }
+}
